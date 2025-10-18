@@ -1,0 +1,11 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%
+    Integer count = (Integer) application.getAttribute("count");
+    if (count == null) count = 0;
+    count++;
+    application.setAttribute("count", count);
+%>
+
+<h2>Header commun</h2>
+<p>Nombre d’affichages : <%= count %></p>
+<hr/>
